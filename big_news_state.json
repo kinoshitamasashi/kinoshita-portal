@@ -1,5 +1,33 @@
 [
   {
+    "title": "高周波GaNはSiC基板からGaN基板へ？ 強みと課題を聞く（EE Times Japan）",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMFlNa1pTX0Z0T3pIM1ZDRmdoaG9xdlQ4cUhRQVo2a1lmdUVnN09QRW91OXJYd1puR3h2bGpOUUFVUXNWN014S2RWT1V3VDJCQ005Vnl6RnlpTDJxUFF4N2NISFhCNl9QbURHV3lwM2ctbDlQMDUtUzlXTkU5ZkJLdXg3TmotdkNV?oc=5",
+    "date": "2026-12-18",
+    "source": "Yahoo!ニュース",
+    "_subcat": "power_semi"
+  },
+  {
+    "title": "サムスン、CES 2027を前にキッチン家電の新ラインナップを発表！沸騰検知を搭載したIHクッキングヒーターやプレショーイベント「The First Look」を開催へ",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nalNtSmktUGRoNW5SUlJBQXgySmVGekp5RkVvX1hrajdNcDdNenpueTlwd0dpUHJMQndIRG5IRlIzWkp4V1luYVBCRnRPYzIwSGhXWG9zbDRGN3VuX1VrMHV0YV9GWDlmazhaMGo0YXUtUEU?oc=5",
+    "date": "2026-12-18",
+    "source": "mashdigi.com",
+    "_subcat": "product"
+  },
+  {
+    "title": "三菱ケミカルと日本製鋼所 ６インチＧａＮ基板を開発",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rd0tlVVhEYmZaUk9ub2dTcDRkYnNXWDJJa3FjQlAxVzdFUWpaZzNLajYwYlRuODZ6SW94U3VxUkVIcExWWFNFcW9haG9pUQ?oc=5",
+    "date": "2026-12-18",
+    "source": "ゴムタイムス",
+    "_subcat": "power_semi"
+  },
+  {
+    "title": "Infineonが第5世代100V GaN 27年末までに300mm量産に移行：比オン抵抗40％改善",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xSEM1SUZReUh2cUFHV01scXNkX2hOMDFzUGxkTFQ4dTRNdEJFazdpYTNzd3ljWlBScF9JZVRsdTR3S2JOOVYxaDlxTTZZSDVMYVgzQkxESWNKdWJOdi1DQmZ6OXF2R3lyVnVV?oc=5",
+    "date": "2026-12-18",
+    "source": "EDN Japan",
+    "_subcat": "power_semi"
+  },
+  {
     "title": "三菱ケミカルと日本製鋼所、パワー半導体向け6インチGaN基板を開発",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GLUxabGJoV2tMOHpfTXc3NUV6aHhJdFlCazdXWjZHWTFXdzVDdDdnVDBmanAtT2lsV3lkQ21CZEVKZU9VWGFoNFpPOU8zSkcxVEZsTzZKZ1VVRjF6UkFn?oc=5",
     "date": "2026-12-17",
@@ -44,6 +72,13 @@
   {
     "title": "Micronが20%のプレミアムで出資、6億ドル提携でWolfspeedが時間外取引で30%超上昇",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3c2pOSWZ3Vmg1OV9GaFk0RGtJUWkxR0JkNzFrQUtwRHptWW1lcUN4azJ5NkhKUFlYeW13NHhZQ01MSExJcENpYXVEZFVBVVRWLTNuQjByaEFsem1qRGxBNVBBTXotR1d1ak5uMXhQMlZjUUl6?oc=5",
+    "date": "2026-12-17",
+    "source": "BigGo ファイナンス",
+    "_subcat": "power_semi"
+  },
+  {
+    "title": "三菱ケミカルGと日本製鋼所、6インチGaN基板を開発 29年度量産目指す",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hNFpzRTFkZDVGVDA2YWpuWmRiUUNUc3dqRnRockxzTTk0ZWRZT2JZMUdYeG5WZzNzQnQtV3p5aHROX29RbTAydWZfYVFoZk8xU2xuMERjN3BGZ2ViZS1ySFZGLXdBYnZKcWd1OVZRVkQ4eXZR?oc=5",
     "date": "2026-12-17",
     "source": "BigGo ファイナンス",
     "_subcat": "power_semi"
@@ -719,54 +754,5 @@
     "date": "2026-11-18",
     "source": "えんウチ",
     "_subcat": "other_appliance"
-  },
-  {
-    "title": "【SEMICON JAPAN 2026出展】薬液を使わずSiCウェハを20μm/hで研磨する「ECMP」など、半導体材料向けの4つの研磨技術を展示",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53UXBKS1pGQzRLbXZSak5JMElEamxNTDlaTHJQM1NxbWpqbWZsa3VxVDIwaHNfTGpXZDA5eGp5eG9QNTIwbkNCd1dJTy1taEFIUTlxVUU0N0dEU1dYTk9nUnR2cHhLX3NyUWxv?oc=5",
-    "date": "2026-11-17",
-    "source": "時事ドットコム",
-    "_subcat": "power_semi"
-  },
-  {
-    "title": "マレリ、GaNドライバー・ユニットで自動車アナリスト協会の「軽量化イノベーション賞」を受賞",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55eG9seE5GaUFrYmdKNWNIdXhnX3B3NFlXLWNaQnRSNUZUZ0ZrdjZ0MWxubmo0WTdmeGtmTU10cWppRDhtbnVINGZicEJQY19icXBWek9UWmt2MW45REhjM04zNnJidFk?oc=5",
-    "date": "2026-11-17",
-    "source": "ニュースメディアVOIX",
-    "_subcat": "power_semi"
-  },
-  {
-    "title": "上からも横からも調理中の焼き加減が見える クイジナート「クリアビュー エアフライヤー」2026年12月上旬発売",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wWlpicUtSZ284YTdXT3UwT2tRRjZIYnE3WHV0R2t2ZnZFZVFmSDllVFBTZVBrbFBNcTdJWFZoUW90LVZ5eFV6TWxMRjlsNl9QMmh3eWxycHBiNDJoVUMzNkFPSDJjZGJyTmphX1JGQkxkWXc?oc=5",
-    "date": "2026-11-17",
-    "source": "anemo（アネモ）",
-    "_subcat": "other_appliance"
-  },
-  {
-    "title": "SEMICON JAPAN",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxdWNYREhpMXRCT0tPV0hOTVk2QUdvZDFoZXNlc1ZMelpwYUZvYnJldFRJZjVtZHJ5cVczT05Pb3piUjZjRktjTGJXTmhIWk5qRjlsTTRjdGZYLUNUQ1BrazhWTXlIaXJo?oc=5",
-    "date": "2026-11-17",
-    "source": "ニコニコニュース",
-    "_subcat": "power_semi"
-  },
-  {
-    "title": "VAIOがノートPCの標準メーカー保証を改訂　「ユーザー過失」「火災／落雷／水害」でも回数制限なしで無償修理　2026年9月以降の新モデルから適用",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nSkxLdDNCRkdRTWNRdl9mX2NZdEc0YXZTMXNkaTRra1lmaE8zSnhUWThnMXZMYzJicHVJNWR1M20tQ3RZeVhZdl9WZDlwZDVraVlqUzRiUlM3djQxdEp4SHMydG5WNWVmQWdFNGZseS3SAXZBVV95cUxPc3k1Z3ZZZ0FGN3U5RjBuNmt0cGc5ZXNjSHE4eHhWN3hCYWc0Y2t6V1dNMkxEbnEwVUVkczNGUVdXSjFvcnBNOHQ3ZWxxSW1zaFhGOXF5M3VLbXBSeHJNSzJ5MFBDU1k3UGFaQ2hxY3JCR0xpT1JR?oc=5",
-    "date": "2026-11-17",
-    "source": "Infoseek",
-    "_subcat": "recall"
-  },
-  {
-    "title": "ヒートシンクを廃して最大25％軽量化。マレリがヘッドランプ用電源に導入したGaNドライバーユニットの構造",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEYWNlZkVCSWJGRUE4OGtIbFFybFU5REJuOFNhbS1MeGUtSmI2UDVzUTcyWDBrUklzQUI2dG1YNUJZSDVFM1pieklCNVEwdw?oc=5",
-    "date": "2026-11-17",
-    "source": "Motor Fan",
-    "_subcat": "power_semi"
-  },
-  {
-    "title": "エネルギー顧客基盤活かす多彩な事業展開 第３の柱「住まい事業」の飛躍的成長目指す | サーラコーポレーション | インタビュー",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUbGRXQ29qYk45WkVsOXM5a3l2WXd4TlRuMVc4cG1feS1QWUlrRmlGMFhLRGRIcEZYN1ltYjZXOUtfNkNBNUtvZ1ZGS05zUnZrMHpkWUJLcDU4MzA?oc=5",
-    "date": "2026-11-17",
-    "source": "株主手帳オンライン",
-    "_subcat": "energy_shift"
   }
 ]
