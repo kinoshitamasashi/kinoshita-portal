@@ -14,6 +14,13 @@
     "_subcat": "competitor"
   },
   {
+    "title": "シンガポールの電気料金、2027年1〜3月は家庭向け7.3%値上げ 都市ガスも4.1%上昇",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lQjBCU1I0NE93bDVlMXI2VjN4T29xVGNRMjVEOGJ3cXVrVXZITTF4OWNsZlhBWVg5WDM0?oc=5",
+    "date": "2026-12-30",
+    "source": "Howl.Link",
+    "_subcat": "energy_shift"
+  },
+  {
     "title": "サムスンは、電気コンロが原因で住宅火災が発生したとして、米国で訴訟を起こされている。",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkdfUHlRcDNpazlQNEFHc0JyNXNQME41WVBGSi1QWmdScmJEeDZhRXF4WXJXU1lPUFFRN3QwUS1oUndjZ1pfVjN0VF8zekRIVnFaSUFxeC1SLWhMeGJNcnJ1UTloT3hpcnBGdWVJUGo0dy1uUVJCSUhpbmJiaDM3d2hwQ2pQczFH?oc=5",
     "date": "2026-12-28",
@@ -117,6 +124,13 @@
     "date": "2026-12-24",
     "source": "大阪大学",
     "_subcat": "power_semi"
+  },
+  {
+    "title": "両面焼き自動調理家電＝タイガー魔法瓶",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MWkduWXZub1JuTEZ6SktJRkVlQ0d4YWZoZkJFeG5LUHhZVTJXbDJGcFViS2RKZGs2YS1udlNxckYyYVZ3SlZnSS1tT082dER1djMwQg?oc=5",
+    "date": "2026-12-24",
+    "source": "時事通信ニュース",
+    "_subcat": "other_appliance"
   },
   {
     "title": "LIXILはトヨタ自動車株式会社に低炭素再生アルミニウム「PremiAL」を供給しています。",
@@ -866,33 +880,5 @@
     "date": "2026-12-01",
     "source": "ニコニコニュース",
     "_subcat": "power_semi"
-  },
-  {
-    "title": "「PCIM 2026」で見たパワー半導体最前線：AIサーバ、ヒューマノイドが新市場に（1/8 ページ）",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBalRZVTdjSy1ITzh5UTgycHFrYXM4ZmptWGtOaW1KcXhnVG5Fby1xc0JJYjZQM0ZmakZnQ2R5Z051cEV3RFJRblgzSnJQLWROd2NBMjF0d2QyaFZvdkZ4NmlnWkpDQWw3S1ZmaEVucw?oc=5",
-    "date": "2026-11-30",
-    "source": "EE Times Japan",
-    "_subcat": "power_semi"
-  },
-  {
-    "title": "東京エレクトロンデバイス、住重アテックス、アイテス、SiCデバイスの潜在欠陥の拡張抑制・可視化を支援する「ゼロSSF受託プラットフォームサービス」を提供開始",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1MVMwYVJadTJkUjBqYm9BM0NDVXN4QjNscHEtaHFBNGFRZTR1SmFQNlpqcmpVckgyTEo2RHoxMjBuWlhicF96ZnBtSHBOaWxUZ1E?oc=5",
-    "date": "2026-11-30",
-    "source": "山陽新聞",
-    "_subcat": "power_semi"
-  },
-  {
-    "title": "東京エレクトロンデバイスら3社、SiC欠陥抑制の受託開始",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yUExPMTlGcTdUUkZSY2ZVUDZRNTZxTHFYSl9ZeXRuWmNvZG5sWjF1Y3VwYlZqLTJ5SGZHZVM4OTJfZWdNZGk0T2lVN2dFRFNvTzE4?oc=5",
-    "date": "2026-11-30",
-    "source": "ニュースメディアVOIX",
-    "_subcat": "power_semi"
-  },
-  {
-    "title": "和平フレイズ、食パンサイズの玉子焼き器などミニ調理器具フルリ2発売",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YOXBOemZTMXRjQW5ycEJyZm8ycG10OExJcVJkdXZYY1FmbzJFOFFTbWpPVG5CX0IydG9ub1RXSFA5VFY3M3c?oc=5",
-    "date": "2026-11-30",
-    "source": "Dellows News",
-    "_subcat": "other_appliance"
   }
 ]
